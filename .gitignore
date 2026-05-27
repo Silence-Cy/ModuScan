@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# ModuScan runtime dirs
+reports/
+logs/
+.cve_cache/
+data/cve_db.json
+
+# Secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
